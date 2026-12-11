@@ -7,4 +7,4 @@ def fractal(n):
         fractal(n[1:])
         print(n[0])
 
-print(fractal(["***", "**", "*"]))
+print(fractal(["***", "**", "*"])) #Any sequence of characters can be used to create the triangle pattern
